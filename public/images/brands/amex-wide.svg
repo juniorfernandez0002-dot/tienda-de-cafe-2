@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 30" width="120" height="30" fill="none">
+  <rect width="120" height="30" rx="4" fill="#006FCF"/>
+  <text x="8" y="13.5" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="8.5" fill="#FFFFFF" letter-spacing="1.2">AMERICAN</text>
+  <text x="8" y="24" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="8.5" fill="#FFFFFF" letter-spacing="1.8">EXPRESS</text>
+  <rect x="90" y="5" width="22" height="20" rx="3" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="1.2"/>
+  <text x="101" y="18.5" text-anchor="middle" font-family="'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif" font-weight="900" font-size="8" fill="#FFFFFF" letter-spacing="0.5">AX</text>
+</svg>
